@@ -96,7 +96,7 @@ class _SubirArchivosScreenState extends State<SubirArchivosScreen> {
                 border: Border.all(color: moradoSuave, width: 2),
                 boxShadow: [
                   BoxShadow(
-                    color: moradoClaro.withOpacity(0.2),
+                    color: moradoClaro,
                     blurRadius: 10,
                     offset: const Offset(0, 5),
                   )
@@ -228,6 +228,7 @@ class _SubirArchivosScreenState extends State<SubirArchivosScreen> {
                   "CONTINUAR",
                   style: TextStyle(
                       fontSize: 16,
+                      color: Colors.white,
                       fontWeight: FontWeight.bold),
                 ),
               ),
